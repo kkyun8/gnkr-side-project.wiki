@@ -10,8 +10,28 @@
 
 ## プロジェクト仕様
 
-## 開発言語
+### RealWorld + 機能追加
 
+RealWorldプロジェクトについて、サンプル
+* https://github.com/gothinkster/realworld
+* https://codebase.show/projects/realworld
+<br>
+
+TodoListとRealWorldプロジェクトの違い、おすすめ理由（韓国語）
+* https://woowabros.github.io/experience/2020/04/14/stop-making-todo-list.html
+
+## 開発言語
+### BackEnd
+NestJs
+* Typescript/Javascriptをもっと勉強したい
+* モダンフレームワークを使いたい
+* 参考URL
+  * https://docs.nestjs.com/
+  * https://qiita.com/elipmoc101/items/9b1e6b3efa62f3c2a166
+  * https://github.com/lujakob/nestjs-realworld-example-app
+
+
+### FrontEnd
 ## 担当
 
 ## 備考
