@@ -20,6 +20,12 @@ RealWorldプロジェクトについて、サンプル
 TodoListとRealWorldプロジェクトの違い、おすすめ理由（韓国語）
 * https://woowabros.github.io/experience/2020/04/14/stop-making-todo-list.html
 
+### アーキテクチャ詳細 
+
+* RestAPI
+* JWT
+* SPA
+
 ## 開発言語
 ### BackEnd
 NestJs
@@ -29,6 +35,9 @@ NestJs
   * https://docs.nestjs.com/
   * https://qiita.com/elipmoc101/items/9b1e6b3efa62f3c2a166
   * https://github.com/lujakob/nestjs-realworld-example-app
+
+Mysql
+* ?
 
 
 ### FrontEnd
