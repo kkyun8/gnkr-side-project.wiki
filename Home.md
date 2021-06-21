@@ -32,6 +32,12 @@ NestJs
 
 
 ### FrontEnd
+React
+* Reactを勉強したい人、経験した人がいる
+* typescriptは後で導入予定
+* 詳細は未定
+
+
 ## 担当
 
 ## 備考
