@@ -35,3 +35,19 @@ NestJs
 ## 担当
 
 ## 備考
+
+## cho's意見   
+フロントはまずJSとReactを使用   
+後でtypescriptを投入することでよろしいでしょうか。   
+   
+フロントで始めるとして、
+> 基本レイアウトを作成
+>> header      
+>> 本文(contents)   
+>> ハッシュタグ   
+>> pageNation   
+>> footer   
+
+> dumyデーター用意詩画面表示まで
+   
+   
