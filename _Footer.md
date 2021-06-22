@@ -1,12 +1,1 @@
-# コミット·メッセージの書き方
-コミットメッセージを作成するために使用するいくつかのルールについて調べてみよう
-
-コミットタイプ指定
-
-- FEAT: 新機能の追加
-- FIX: バグ修正
-- DOCS: 文書修正
-- STYLE: スタイル関連機能(コードフォーマット、セミコロン漏れ、コード自体の変更がない場合)
-- REFACTOR: コードリフェクトリング
-- TEST: テストコート、リペクトリングテストコードの追加
-- CHORE: ビルド業務修正、パッケージマネージャ修正(ex.gitignore修正の場合)
+[RealWorld Github](https://github.com/gothinkster/realworld) | [RealWorld example apps](https://codebase.show/projects/realworld)
