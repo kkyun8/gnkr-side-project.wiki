@@ -1,9 +1,3 @@
-# 決定されたもの
-
-### 仕様未定
-
-## Isandaddy
-
 ### real-world project. 
    
    ***[우아한 형제들 기술 블로그](https://woowabros.github.io/experience/2020/04/14/stop-making-todo-list.html) 참조***     
@@ -25,4 +19,3 @@
    ![완성이미지예](https://rhg.dev/images/realworld-homepage.png)
        
    
-## kkyun8
